@@ -119,8 +119,8 @@ My expertise spans AWS cloud architecture, Azure, Kubernetes, MLOps pipelines, c
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rameshcreations&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rameshcreations&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rameshcreations&theme=tokyonight" alt="GitHub Stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rameshcreations&theme=tokyonight" alt="Top Languages"/>
 </p>
 
 <p align="center">
